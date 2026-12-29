@@ -1,0 +1,117 @@
+.why-choose-section {
+  padding-block: clamp(64px, 8vw, 104px);
+  background: var(--color-background);
+}
+
+.why-choose-section__heading {
+  max-width: 700px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.why-choose-section__eyebrow {
+  margin-bottom: 12px;
+  color: var(--color-accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.why-choose-section__title {
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.why-choose-section__description {
+  max-width: 630px;
+  margin: 15px auto 0;
+  color: var(--color-text-secondary);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.why-choose-card {
+  min-height: 220px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 24px 22px;
+  background: var(--color-surface);
+  transition:
+    border-color var(--transition-base),
+    box-shadow var(--transition-base),
+    transform var(--transition-fast);
+}
+
+.why-choose-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.why-choose-card__icon {
+  width: 46px;
+  height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(196 154 85 / 42%);
+  border-radius: var(--radius-md);
+  color: var(--color-accent);
+  background: var(--color-background);
+}
+
+.why-choose-card__title {
+  margin-top: 18px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+
+.why-choose-card__description {
+  margin-top: 9px;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+@media (max-width: 960px) {
+  .why-choose-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .why-choose-section {
+    padding-block: 58px;
+  }
+
+  .why-choose-section__heading {
+    margin-bottom: 28px;
+    text-align: left;
+  }
+
+  .why-choose-section__description {
+    margin-inline: 0;
+  }
+
+  .why-choose-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+  }
+
+  .why-choose-card {
+    min-height: 0;
+    padding: 21px;
+  }
+}

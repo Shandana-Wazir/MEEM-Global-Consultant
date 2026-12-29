@@ -1,0 +1,107 @@
+.about-section {
+  padding-block: clamp(64px, 8vw, 104px);
+  background: var(--color-surface);
+}
+
+.about-section__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(40px, 7vw, 96px);
+}
+
+.about-section__visual {
+  position: relative;
+  min-width: 0;
+  padding: 0 12px 12px 0;
+}
+
+.about-section__visual::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 38%;
+  height: 34%;
+  border-right: 2px solid var(--color-gold);
+  border-bottom: 2px solid var(--color-gold);
+  border-bottom-right-radius: var(--radius-lg);
+  content: '';
+}
+
+.about-section__image {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: clamp(340px, 37vw, 470px);
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+  object-position: center;
+  box-shadow: var(--shadow-md);
+}
+
+.about-section__content {
+  max-width: 610px;
+}
+
+.about-section__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 17px;
+  color: var(--color-accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.about-section__eyebrow::before {
+  width: 25px;
+  border-top: 1px solid var(--color-gold);
+  content: '';
+}
+
+.about-section__title {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.about-section__description {
+  margin-top: 22px;
+  color: var(--color-text-secondary);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+@media (max-width: 760px) {
+  .about-section {
+    padding-block: 58px;
+  }
+
+  .about-section__layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+  }
+
+  .about-section__visual {
+    max-width: 580px;
+  }
+
+  .about-section__image {
+    height: clamp(300px, 68vw, 410px);
+  }
+
+  .about-section__title {
+    font-size: clamp(2rem, 7vw, 2.75rem);
+  }
+}
+
+@media (max-width: 420px) {
+  .about-section__image {
+    height: 280px;
+  }
+}
